@@ -1,0 +1,38 @@
+"hns"
+{
+  "base"      "base"
+  "title"     "Hide&Seek Advanced"
+  "maps"      "^hns_"
+  "category"  "pvp"
+  "menusystem" "1"
+
+  "settings"
+  {
+    1
+    {
+      "name"       "hns_rounds_total"
+      "text"       "Rounds (Total)"
+      "help"       "How many rounds to play before map vote"
+      "type"       "Numeric"
+      "default"    "8"
+    }
+
+    2
+    {
+      "name"       "hns_round_time"
+      "text"       "Round Time (seconds)"
+      "help"       "How long the SEEK phase lasts"
+      "type"       "Numeric"
+      "default"    "240"
+    }
+
+    3
+    {
+      "name"       "hns_seek_freeze"
+      "text"       "Seeker Freeze Time (seconds)"
+      "help"       "How long the seeker is frozen at round start"
+      "type"       "Numeric"
+      "default"    "25"
+    }
+  }
+}
